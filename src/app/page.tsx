@@ -1,65 +1,137 @@
-import Image from "next/image";
+"use client";
+
+import { useState, useEffect } from "react";
+import { useSearchParams } from "next/navigation";
+import { AnimatePresence, motion } from "framer-motion";
+import { HeroSection } from "@/components/HeroSection";
+import { ExperienceFlow } from "@/components/ExperienceFlow";
+import { ExecutiveDashboard } from "@/components/ExecutiveDashboard";
+import { MouseFollower } from "@/components/MouseFollower";
+import { DigitalBroker } from "@/components/DigitalBroker";
+import { PropertyImmersion } from "@/components/PropertyImmersion";
+import { InteractiveMap } from "@/components/InteractiveMap";
+
+type AppState = "hero" | "experience" | "dashboard" | "immersion" | "map";
 
 export default function Home() {
+  const [appState, setAppState] = useState<AppState>("hero");
+  const [profileData, setProfileData] = useState<any>(null);
+  const [selectedProperty, setSelectedProperty] = useState<any>(null);
+  const searchParams = useSearchParams();
+
+  useEffect(() => {
+    const propId = searchParams.get('prop');
+    if (propId) {
+      // Carregar dados dos imóveis para encontrar o selecionado
+      fetch('/api/properties') // Vou precisar garantir que essa rota retorne todos os imóveis publicamente
+        .then(res => res.json())
+        .then(data => {
+          const property = data.find((p: any) => p.id === propId);
+          if (property) {
+            setSelectedProperty(property);
+            setAppState("immersion");
+          }
+        })
+        .catch(err => console.error("Erro ao carregar imóvel via link:", err));
+    }
+  }, [searchParams]);
+
+  const handleStartExperience = () => {
+    setAppState("experience");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const handleExperienceComplete = (data: any) => {
+    setProfileData(data);
+    setAppState("dashboard");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const handleReset = () => {
+    setProfileData(null);
+    setAppState("hero");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const openProperty = (property: any) => {
+    setSelectedProperty(property);
+    setAppState("immersion");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const closeProperty = () => {
+    setSelectedProperty(null);
+    setAppState("dashboard");
+  };
+
+  const openMap = () => {
+    setAppState("map");
+  }
+
+  const closeMap = () => {
+    if (selectedProperty) {
+      setAppState("immersion");
+    } else {
+      setAppState("dashboard");
+    }
+  }
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+    <main className="min-h-screen flex flex-col relative w-full bg-[radial-gradient(ellipse_at_top,_#262626_0%,_#000000_100%)] frontend-experience">
+      <MouseFollower />
+      {appState !== "hero" && appState !== "map" && <DigitalBroker property={selectedProperty} profileData={profileData} />}
+
+      <AnimatePresence mode="wait">
+        {appState === "hero" && (
+          <motion.div
+            key="hero"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0, y: -20 }}
+            transition={{ duration: 0.5 }}
+            className="flex-1 w-full"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            <HeroSection onStartSimulation={handleStartExperience} />
+          </motion.div>
+        )}
+
+        {appState === "experience" && (
+          <motion.div
+            key="experience"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.95 }}
+            transition={{ duration: 0.6 }}
+            className="flex-1 w-full"
           >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+            <ExperienceFlow onComplete={handleExperienceComplete} />
+          </motion.div>
+        )}
+
+        {appState === "dashboard" && (
+          <motion.div
+            key="dashboard"
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.95 }}
+            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+            className="flex-1 w-full"
+          >
+            <ExecutiveDashboard profileData={profileData} onReset={handleReset} onOpenProperty={openProperty} onOpenMap={openMap} />
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Overlays */}
+      <AnimatePresence>
+        {appState === "immersion" && selectedProperty && (
+          <PropertyImmersion property={selectedProperty} profileData={profileData} onClose={closeProperty} onOpenMap={openMap} />
+        )}
+        {appState === "map" && (
+          <InteractiveMap onClose={closeMap} property={selectedProperty} />
+        )}
+      </AnimatePresence>
+    </main>
   );
 }
+

@@ -1,0 +1,435 @@
+[
+  {
+    "id": "prop-studio-bueno",
+    "title": "Studio Hub Bueno",
+    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 450.000",
+    "stats": "1 Quarto • 42m² • Coworking no Prédio",
+    "minIncome": "Até R$ 10.000",
+    "neighborhood": "Setor Bueno",
+    "tags": {
+      "incomeTier": [
+        "Até R$ 10.000",
+        "R$ 10.000 - R$ 25.000"
+      ],
+      "work": [
+        "100% Remoto",
+        "Híbrido Flexível",
+        "Presencial (Escritório)"
+      ],
+      "family": [
+        "Solteiro(a)",
+        "Pets são prioridade"
+      ],
+      "vibe": [
+        "Centro Dinâmico e Urbano",
+        "Comunidade e Convivência"
+      ]
+    },
+    "features": {
+      "incomeReason": "Excelente custo-benefício e alto potencial de rentabilidade via locação.",
+      "workReason": "Prédio conta com coworking moderno, perfeito para trabalho híbrido.",
+      "spaceReason": "Planta otimizada e fácil de manter, ideal para quem passa o dia fora.",
+      "routineReason": "No coração do Bueno, perto de parques e principais vias."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-loft-universitario",
+    "title": "Loft Essence Leste",
+    "image": "https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 380.000",
+    "stats": "Loft Duplex • 55m² • Pé Direito Duplo",
+    "minIncome": "Até R$ 10.000",
+    "neighborhood": "Setor Leste Universitário",
+    "tags": {
+      "incomeTier": [
+        "Até R$ 10.000"
+      ],
+      "work": [
+        "100% Remoto",
+        "Híbrido Flexível"
+      ],
+      "family": [
+        "Solteiro(a)",
+        "Casal"
+      ],
+      "vibe": [
+        "Centro Dinâmico e Urbano",
+        "Comunidade e Convivência"
+      ]
+    },
+    "features": {
+      "incomeReason": "Região com alta demanda estudantil e médica, garantia de valorização.",
+      "workReason": "Layout aberto permite criar um home office iluminado e criativo.",
+      "spaceReason": "Sensação de amplitude proporcionada pelas janelas piso-teto.",
+      "routineReason": "Acesso imediato às melhores universidades e hospitais da capital."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-apto-amazonia",
+    "title": "Residencial Amazon Life",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 520.000",
+    "stats": "2 Quartos (1 Suíte) • 68m² • Lazer Completo",
+    "minIncome": "Até R$ 10.000",
+    "neighborhood": "Parque Amazônia",
+    "tags": {
+      "incomeTier": [
+        "Até R$ 10.000",
+        "R$ 10.000 - R$ 25.000"
+      ],
+      "work": [
+        "Presencial (Escritório)",
+        "Viajo Constantemente"
+      ],
+      "family": [
+        "Casal",
+        "Família com Filhos"
+      ],
+      "vibe": [
+        "Natureza e Tranquilidade",
+        "Comunidade e Convivência"
+      ]
+    },
+    "features": {
+      "incomeReason": "Bairro em pleno desenvolvimento com valorização consistente.",
+      "workReason": "Acesso rápido às rodovias e setores corporativos da zona sul.",
+      "spaceReason": "Condomínio clube perfeito para o final de semana em família.",
+      "routineReason": "Comércio farto na porta de casa sem perder a tranquilidade."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-apto-jardim-goias",
+    "title": "Apto Park Vaca Brava",
+    "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 950.000",
+    "stats": "3 Quartos (1 Suíte) • 89m² • Varanda Gourmet",
+    "minIncome": "R$ 10.000 - R$ 25.000",
+    "neighborhood": "Jardim Goiás",
+    "tags": {
+      "incomeTier": [
+        "R$ 10.000 - R$ 25.000"
+      ],
+      "work": [
+        "Híbrido Flexível",
+        "Presencial (Escritório)"
+      ],
+      "family": [
+        "Casal",
+        "Família com Filhos",
+        "Pets são prioridade"
+      ],
+      "vibe": [
+        "Comunidade e Convivência",
+        "Natureza e Tranquilidade"
+      ]
+    },
+    "features": {
+      "incomeReason": "Investimento seguro em um dos bairros que mais valoriza na capital.",
+      "workReason": "Acesso rápido aos polos comerciais e proximidade com shopping.",
+      "spaceReason": "Espaço perfeito para a família crescer com conforto e privacidade.",
+      "routineReason": "A 5 minutos de caminhada do Parque Vaca Brava e Flamboyant."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-apto-alto-gloria",
+    "title": "Apto Skyline Alto da Glória",
+    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 1.450.000",
+    "stats": "3 Suítes Plenas • 135m² • Andar Alto",
+    "minIncome": "R$ 10.000 - R$ 25.000",
+    "neighborhood": "Alto da Glória",
+    "tags": {
+      "incomeTier": [
+        "R$ 10.000 - R$ 25.000",
+        "R$ 25.000 - R$ 50.000"
+      ],
+      "work": [
+        "100% Remoto",
+        "Híbrido Flexível"
+      ],
+      "family": [
+        "Família com Filhos",
+        "Casal"
+      ],
+      "vibe": [
+        "Centro Dinâmico e Urbano",
+        "Luxo e Exclusividade"
+      ]
+    },
+    "features": {
+      "incomeReason": "Imóvel de alto padrão em região nobre, consolidado e rentável.",
+      "workReason": "Espaço para escritório amplo e vista desobstruída da cidade.",
+      "spaceReason": "Acabamento premium e integração inteligente entre living e cozinha.",
+      "routineReason": "Polo gastronômico a poucos minutos do seu elevador."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-sobrado-canedo",
+    "title": "Sobrado Flora Canedo",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 1.800.000",
+    "stats": "4 Quartos • 210m² • Quintal com Piscina",
+    "minIncome": "R$ 10.000 - R$ 25.000",
+    "neighborhood": "Senador Canedo (Condomínio)",
+    "tags": {
+      "incomeTier": [
+        "R$ 10.000 - R$ 25.000"
+      ],
+      "work": [
+        "100% Remoto",
+        "Viajo Constantemente"
+      ],
+      "family": [
+        "Família com Filhos",
+        "Pets são prioridade"
+      ],
+      "vibe": [
+        "Natureza e Tranquilidade",
+        "Comunidade e Convivência"
+      ]
+    },
+    "features": {
+      "incomeReason": "O metro quadrado de luxo que mais cresce na região metropolitana.",
+      "workReason": "Trabalhar com o silêncio da natureza ao seu redor.",
+      "spaceReason": "O sonho do gramado privativo e lazer completo para os fins de semana.",
+      "routineReason": "Condomínio com infraestrutura completa, você não precisa sair para quase nada."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-casa-jardins",
+    "title": "Casa Jardins Viena",
+    "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 3.200.000",
+    "stats": "4 Suítes • 280m² • Área de Lazer Integrada",
+    "minIncome": "R$ 25.000 - R$ 50.000",
+    "neighborhood": "Aparecida de Goiânia",
+    "tags": {
+      "incomeTier": [
+        "R$ 25.000 - R$ 50.000"
+      ],
+      "work": [
+        "100% Remoto",
+        "Viajo Constantemente"
+      ],
+      "family": [
+        "Família com Filhos",
+        "Pets são prioridade"
+      ],
+      "vibe": [
+        "Natureza e Tranquilidade",
+        "Comunidade e Convivência"
+      ]
+    },
+    "features": {
+      "incomeReason": "Condomínio maduro, garantia de liquidez e excelente convívio social.",
+      "workReason": "Escritório térreo isolado do movimento da casa.",
+      "spaceReason": "Quintal espaçoso com piscina aquecida e churrasqueira para o final de semana.",
+      "routineReason": "Segurança armada 24h, garantindo total paz de espírito para a família."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-cobertura-oeste",
+    "title": "Cobertura 360 Setor Oeste",
+    "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 4.500.000",
+    "stats": "Cobertura Linear • 310m² • Spa Privativo",
+    "minIncome": "R$ 25.000 - R$ 50.000",
+    "neighborhood": "Setor Oeste",
+    "tags": {
+      "incomeTier": [
+        "R$ 25.000 - R$ 50.000"
+      ],
+      "work": [
+        "Híbrido Flexível",
+        "Presencial (Escritório)"
+      ],
+      "family": [
+        "Casal",
+        "Família com Filhos"
+      ],
+      "vibe": [
+        "Luxo e Exclusividade",
+        "Centro Dinâmico e Urbano"
+      ]
+    },
+    "features": {
+      "incomeReason": "Raridade no mercado imobiliário: planta linear de altíssimo padrão no miolo do Setor Oeste.",
+      "workReason": "Vista inspiradora para todas as reuniões e proximidade aos tribunais.",
+      "spaceReason": "Piscina e jacuzzi nas nuvens, a definição de viver bem.",
+      "routineReason": "Parque Lago das Rosas e Bosque dos Buritis a poucos minutos."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-casa-cruzeiro",
+    "title": "Villa Alphaville Cruzeiro",
+    "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 5.900.000",
+    "stats": "4 Suítes • 450m² • Arquitetura Moderna",
+    "minIncome": "R$ 25.000 - R$ 50.000",
+    "neighborhood": "Alphaville Cruzeiro",
+    "tags": {
+      "incomeTier": [
+        "R$ 25.000 - R$ 50.000"
+      ],
+      "work": [
+        "100% Remoto",
+        "Viajo Constantemente"
+      ],
+      "family": [
+        "Família com Filhos",
+        "Pets são prioridade"
+      ],
+      "vibe": [
+        "Luxo e Exclusividade",
+        "Natureza e Tranquilidade"
+      ]
+    },
+    "features": {
+      "incomeReason": "Posicionamento premium dentro do melhor Alphaville de Goiânia.",
+      "workReason": "Conceito aberto que transforma a casa inteira em um ambiente criativo.",
+      "spaceReason": "Pé direito triplo e iluminação natural em 100% do tempo.",
+      "routineReason": "Clube Alphaville completo como extensão do seu quintal."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-opus-verti",
+    "title": "Opus Verti Marista",
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 6.850.000",
+    "stats": "4 Suítes • 340m² • Piscina Privativa",
+    "minIncome": "Acima de R$ 50.000",
+    "neighborhood": "Setor Marista",
+    "tags": {
+      "incomeTier": [
+        "Acima de R$ 50.000"
+      ],
+      "work": [
+        "Híbrido Flexível",
+        "100% Remoto"
+      ],
+      "family": [
+        "Família com Filhos",
+        "Casal"
+      ],
+      "vibe": [
+        "Luxo e Exclusividade",
+        "Centro Dinâmico e Urbano"
+      ]
+    },
+    "features": {
+      "incomeReason": "Um ativo de alta liquidez e valorização no metro quadrado mais desejado de Goiânia.",
+      "workReason": "Home office com vista panorâmica para o skyline do Marista, garantindo status em todas as reuniões.",
+      "spaceReason": "Planta com integração total, ideal para quem recebe convidados e valoriza o convívio familiar.",
+      "routineReason": "A poucos passos dos melhores restaurantes e escolas bilíngues da cidade."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-kingdom-park",
+    "title": "Kingdom Park Residence",
+    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 11.500.000",
+    "stats": "5 Suítes • 482m² • Varanda no Eixo",
+    "minIncome": "Acima de R$ 50.000",
+    "neighborhood": "Setor Oeste",
+    "tags": {
+      "incomeTier": [
+        "Acima de R$ 50.000"
+      ],
+      "work": [
+        "Presencial (Escritório)",
+        "Híbrido Flexível"
+      ],
+      "family": [
+        "Família com Filhos"
+      ],
+      "vibe": [
+        "Luxo e Exclusividade",
+        "Centro Dinâmico e Urbano"
+      ]
+    },
+    "features": {
+      "incomeReason": "Habitar o edifício mais icônico e luxuoso da região Centro-Oeste.",
+      "workReason": "Localização estratégica próxima aos principais centros jurídicos e governamentais.",
+      "spaceReason": "Espaços monumentais e pé-direito duplo que elevam a percepção de amplitude.",
+      "routineReason": "Frente ao Parque Lago das Rosas, proporcionando ar puro e lazer imediato."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-alphaville-mansion",
+    "title": "Mansão Brise Alphaville",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 13.200.000",
+    "stats": "5 Suítes • 850m² Terreno • Cinema",
+    "minIncome": "Acima de R$ 50.000",
+    "neighborhood": "Alphaville Araguaia",
+    "tags": {
+      "incomeTier": [
+        "Acima de R$ 50.000"
+      ],
+      "work": [
+        "100% Remoto",
+        "Viajo Constantemente"
+      ],
+      "family": [
+        "Família com Filhos",
+        "Pets são prioridade"
+      ],
+      "vibe": [
+        "Natureza e Tranquilidade",
+        "Luxo e Exclusividade"
+      ]
+    },
+    "features": {
+      "incomeReason": "Segurança patrimonial e qualidade de vida inigualável para o seu nível de investimento.",
+      "workReason": "Refúgio total de silêncio para máxima produtividade, longe da agitação urbana.",
+      "spaceReason": "Amplo jardim e área de lazer privativa, o paraíso para crianças e seus pets.",
+      "routineReason": "Conveniência de luxo à porta do condomínio e acesso rápido à rodovia."
+    },
+    "brokerId": "broker-01"
+  },
+  {
+    "id": "prop-plateau-dor",
+    "title": "Casa Canvas Plateau d'Or",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop",
+    "price": "R$ 15.500.000",
+    "stats": "Design Biofílico • 520m² • Automação",
+    "minIncome": "Acima de R$ 50.000",
+    "neighborhood": "Plateau d'Or",
+    "tags": {
+      "incomeTier": [
+        "Acima de R$ 50.000"
+      ],
+      "work": [
+        "100% Remoto",
+        "Híbrido Flexível"
+      ],
+      "family": [
+        "Casal",
+        "Pets são prioridade"
+      ],
+      "vibe": [
+        "Natureza e Tranquilidade",
+        "Centro Dinâmico e Urbano"
+      ]
+    },
+    "features": {
+      "incomeReason": "Arquitetura premiada que garante valorização contínua e destaque no mercado.",
+      "workReason": "Ambientes hiper-tecnológicos preparados para o futuro do trabalho.",
+      "spaceReason": "Integração interior-exterior que traz o verde para dentro do seu dia a dia.",
+      "routineReason": "Conceito de 'Walkability' com o hub comercial de luxo do condomínio."
+    },
+    "brokerId": "broker-01"
+  }
+]

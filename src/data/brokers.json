@@ -1,0 +1,18 @@
+[
+  {
+    "id": "admin-master",
+    "name": "Administrador Master",
+    "email": "admin@imob.com",
+    "password": "admin123",
+    "role": "master",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=100&auto=format&fit=crop"
+  },
+  {
+    "id": "broker-01",
+    "name": "Guilherme Corretor",
+    "email": "corretor1@imob.com",
+    "password": "123",
+    "role": "broker",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=100&auto=format&fit=crop"
+  }
+]
